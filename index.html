@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsh — Java Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#hero">H<span class="accent">.</span></a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-toggle__icon" id="themeIcon">🌙</span>
+        </button>
+        <a class="btn btn--sm" href="#contact">Hire Me</a>
+      </div>
+      <button class="nav__burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certs</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <canvas class="hero__canvas" id="heroCanvas"></canvas>
+    <div class="hero__content">
+      <div class="hero__badge reveal">Available for Opportunities</div>
+      <h1 class="hero__name reveal">
+        Hi, I'm <span class="gradient-text">Harsh Sanodiya</span>
+      </h1>
+      <p class="hero__role reveal">
+        <span class="typed" id="typedText"></span>
+        <span class="cursor">|</span>
+      </p>
+      <p class="hero__desc reveal">
+        B.Tech CSE student passionate about building robust backend systems with Java & Spring Boot.
+      </p>
+      <div class="hero__cta reveal">
+        <a class="btn btn--primary" href="#projects">View My Work</a>
+        <a class="btn btn--ghost" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <div class="scroll-indicator">
+        <div class="scroll-indicator__dot"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">01 — About</span>
+        <h2 class="section__title">Who I Am</h2>
+      </div>
+      <div class="about__grid">
+           <!-- PHOTO -->
+        <div class="about__photo reveal">
+          <div class="photo-wrapper">
+          <img src="d981548c-ac35-404a-b894-5cf3c8421753.png" alt="Harsh" class="profile-photo" />
+            <div class="photo-ring"></div>
+            <div class="photo-dot dot-blue"></div>
+            <div class="photo-dot dot-green"></div>
+          </div>
+        </div>
+        
+        <div class="about__text reveal">
+          <p>I am a <strong>B.Tech Computer Science</strong> student with a deep passion for Java Backend Development. I love architecting clean, scalable backend systems and learning every layer of the stack from database queries to REST API design.</p>
+          <p>My goal is to become a skilled Java Backend Developer who builds software that matters — reliable, performant, and maintainable.</p>
+          <div class="about__tags">
+            <span>☕ Java Enthusiast</span>
+            <span>🌱 Lifelong Learner</span>
+            <span>🚀 Backend Focused</span>
+            <span>📚 CSE Student</span>
+          </div>
+        </div>
+        <div class="about__card reveal">
+          <div class="edu-card">
+            <div class="edu-card__icon">🎓</div>
+            <div>
+              <h3>B.Tech Computer Science Engineering</h3>
+              <p>RGPV Affiliated College</p>
+              <span class="edu-card__status">Currently Enrolled</span>
+            </div>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-item">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">15+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">∞</span>
+              <span class="stat-label">Curiosity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">02 — Skills</span>
+        <h2 class="section__title">My Toolkit</h2>
+      </div>
+      <div class="skills__grid">
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group__title"><span class="skill-group__dot dot--blue"></span>Core Java</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Core Java</span>
+            <span class="skill-tag">Advanced Java</span>
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">JDBC</span>
+            <span class="skill-tag">Servlets</span>
+            <span class="skill-tag">JSP</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group__title"><span class="skill-group__dot dot--green"></span>Frameworks</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Spring</span>
+            <span class="skill-tag">Spring Boot</span>
+            <span class="skill-tag">Hibernate</span>
+            <span class="skill-tag">REST API</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group__title"><span class="skill-group__dot dot--yellow"></span>Database</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group__title"><span class="skill-group__dot dot--red"></span>Frontend & Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Proficiency bars -->
+      <div class="progress-section reveal">
+        <h3 class="progress-section__title">Proficiency Levels</h3>
+        <div class="progress-list">
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>Java &amp; OOP</span><span>90%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="90" style="--c: var(--google-blue)"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>Spring Boot</span><span>75%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="75" style="--c: var(--google-green)"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>REST API / Hibernate</span><span>70%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="70" style="--c: var(--google-yellow)"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>MySQL</span><span>80%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="80" style="--c: var(--google-red)"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>HTML / CSS / JS</span><span>65%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="65" style="--c: var(--google-blue)"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">03 — Projects</span>
+        <h2 class="section__title">What I've Built</h2>
+      </div>
+      <div class="projects__grid">
+
+        <div class="project-card reveal">
+          <div class="project-card__header" style="--accent: var(--google-blue)">
+            <div class="project-card__icon">🌐</div>
+            <div class="project-card__num">01</div>
+          </div>
+          <div class="project-card__body">
+            <h3>Portfolio Website</h3>
+            <p>A personal portfolio to showcase my skills, projects, and experience. Built with modern web technologies.</p>
+            <div class="project-card__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+          <div class="project-card__footer">
+            <a class="project-link" href="#">View Project →</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-card__header" style="--accent: var(--google-green)">
+            <div class="project-card__icon">🎓</div>
+            <div class="project-card__num">02</div>
+          </div>
+          <div class="project-card__body">
+            <h3>Student Management System</h3>
+            <p>A full-featured backend system to manage student records, marks, and enrollment using Java & Spring Boot.</p>
+            <div class="project-card__tags">
+              <span>Java</span><span>Spring Boot</span><span>MySQL</span>
+            </div>
+          </div>
+          <div class="project-card__footer">
+            <a class="project-link" href="#">View Project →</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-card__header" style="--accent: var(--google-yellow)">
+            <div class="project-card__icon">🏦</div>
+            <div class="project-card__num">03</div>
+          </div>
+          <div class="project-card__body">
+            <h3>Banking Management System</h3>
+            <p>Secure banking backend handling accounts, transactions, and balance management with role-based access.</p>
+            <div class="project-card__tags">
+              <span>Java</span><span>JDBC</span><span>MySQL</span>
+            </div>
+          </div>
+          <div class="project-card__footer">
+            <a class="project-link" href="#">View Project →</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-card__header" style="--accent: var(--google-red)">
+            <div class="project-card__icon">👥</div>
+            <div class="project-card__num">04</div>
+          </div>
+          <div class="project-card__body">
+            <h3>Employee Management System</h3>
+            <p>REST API-driven system for managing employee data, departments, and payroll using Spring Boot & Hibernate.</p>
+            <div class="project-card__tags">
+              <span>Spring Boot</span><span>Hibernate</span><span>REST API</span>
+            </div>
+          </div>
+          <div class="project-card__footer">
+            <a class="project-link" href="#">View Project →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section section--alt" id="certifications">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">04 — Certifications</span>
+        <h2 class="section__title">Credentials</h2>
+      </div>
+      <div class="cert-grid">
+
+        <div class="cert-card reveal">
+          <div class="cert-card__badge" style="--c: var(--google-blue)">☕</div>
+          <div class="cert-card__body">
+            <h3>Java Certification</h3>
+            <p>Demonstrated proficiency in Core Java programming fundamentals, OOP, and data structures.</p>
+            <span class="cert-card__verified">✔ Verified</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-card__badge" style="--c: var(--google-green)">🍃</div>
+          <div class="cert-card__body">
+            <h3>Spring Boot Certification</h3>
+            <p>Certified in building production-grade Spring Boot applications with REST APIs and data persistence.</p>
+            <span class="cert-card__verified">✔ Verified</span>
+          </div>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-card__badge" style="--c: var(--google-yellow)">🗄️</div>
+          <div class="cert-card__body">
+            <h3>SQL Certification</h3>
+            <p>Certified in structured query language including DDL, DML, joins, subqueries, and database design.</p>
+            <span class="cert-card__verified">✔ Verified</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">05 — Contact</span>
+        <h2 class="section__title">Let's Connect</h2>
+      </div>
+      <p class="contact__sub reveal">I'm open to internship and full-time opportunities. Feel free to reach out!</p>
+      <div class="contact__grid">
+
+        <a class="contact-card reveal" href="mailto:#">
+          <div class="contact-card__icon" style="--c: var(--google-blue)">📧</div>
+          <div>
+            <h4>Email</h4>
+            <span>harshsanodiya72@gmail.com</span>
+          </div>
+        </a>
+
+        <a class="contact-card reveal" href="tel:#">
+          <div class="contact-card__icon" style="--c: var(--google-green)">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <span>7000931209</span>
+          </div>
+        </a>
+
+        <a class="contact-card reveal" href="#" target="_blank">
+          <div class="contact-card__icon" style="--c: var(--google-yellow)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.083-.73.083-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+          </div>
+          <div>
+            <h4>GitHub</h4>
+            <span>https://github.com/harshsanodiya72-web</span>
+          </div>
+        </a>
+
+        <a class="contact-card reveal" href="#" target="_blank">
+          <div class="contact-card__icon" style="--c: var(--google-red)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <div>
+            <h4>LinkedIn</h4>
+            <span>Harsh Sanodia</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed & Built by <span class="accent">Harsh</span> · 2025</p>
+      <p class="footer__sub">Java Backend Developer · Open to Opportunities</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
